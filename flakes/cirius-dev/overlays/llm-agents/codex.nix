@@ -10,13 +10,13 @@
   zstd,
 }:
 let
-  version = "0.172.0";
+  version = "0.174.0";
   platform = stdenvNoCC.hostPlatform;
   hashes = {
-    x86_64-linux = "sha256-QOFauXgwtxpkKktzKMpMMBvwteD6r+aKqm4alLBP8V8=";
-    aarch64-linux = "sha256-62JbYTaQjp5fcN4z70FmmM77cEP0n9WuFUxbpZQ9NOo=";
-    x86_64-darwin = "sha256-XNgWy1hpGP1GDAvCdbzu2/8/35KROfb4Q5SxyQXh1Ls=";
-    aarch64-darwin = "sha256-R1q8U8NJ6oAt3Zyw2xN2vvewVTtigsguRC56oJc82aU=";
+    x86_64-linux = "sha256-IWLTEWGyHKN+qFUjUxtAyFe27IqFGWqmF15Rd+9ndxA=";
+    aarch64-linux = "sha256-4ba1KbY4WTwItDh9ehAHZ+elLjH8gVTlCQrmkEumJ1k=";
+    x86_64-darwin = "sha256-ex9g/wA+YCdgwRYeyWH0sVWqiqEVX5/diFHbgf9stg8=";
+    aarch64-darwin = "sha256-Zsmrn9zN4rB1yxzkACqcHrLAMmD5+2rqwiKDpqUh+dw=";
   };
   target = "${platform.parsed.cpu.name}-${
     if platform.isLinux then "unknown-linux-musl" else "apple-darwin"
