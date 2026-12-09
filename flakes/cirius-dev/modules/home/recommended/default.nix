@@ -32,8 +32,6 @@
             gnutar
             postgresql
             tabularis
-            se-adopt
-            artifact-plane
             ttyd
             prek
             lychee
