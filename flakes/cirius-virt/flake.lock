@@ -9,11 +9,11 @@
       },
       "locked": {
         "dir": "flakes/cirius-lib",
-        "lastModified": 1796804098,
-        "narHash": "sha256-whSOAKCNuRLg9rUgu0VGurIqZSsuaU3aEjo3Pd+jkuM=",
+        "lastModified": 1797067503,
+        "narHash": "sha256-Nwe71DDwvwSaZDE+XzqTe6R/8+axPXv9GLbNEZMNqy0=",
         "owner": "cirius-nix",
         "repo": "cirius-nix-facade",
-        "rev": "02fe44946eb9f56a6c307d7c59eb5ac8c4ff4ee1",
+        "rev": "beb037e9585017a90a3ce8f6d4e841d423641a2e",
         "type": "github"
       },
       "original": {
@@ -132,11 +132,11 @@
     },
     "nixpkgs": {
       "locked": {
-        "lastModified": 1796541329,
-        "narHash": "sha256-MUOpxIfAgUwK21CCfOOVW5fUuVQZp0NF0aIqd5iCPYA=",
+        "lastModified": 1797460341,
+        "narHash": "sha256-NxW4dvb9hbBje56jymYsBWiG0ychvcbDJknuLDnO7zE=",
         "owner": "nixos",
         "repo": "nixpkgs",
-        "rev": "f13cc2263db2091fb4650f8029eb334455cbde33",
+        "rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
         "type": "github"
       },
       "original": {
